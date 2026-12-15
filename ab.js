@@ -11,7 +11,7 @@
   window.__P = v === "b"
     ? { bas: "4,99", basDe: "10,90", comp: "29,90", compDe: "37,90", pop: "14,90", popDe: "29,90",
         cBas: "21CFB960", cComp: "CAAE25A2", cPop: "12BD8850" }
-    : { bas: "10,90", basDe: "59,90", comp: "37,90", compDe: "197,00", pop: "21,90", popDe: "37,90",
+    : { bas: "10,90", basDe: "", comp: "37,90", compDe: "", pop: "21,90", popDe: "37,90",
         cBas: "D5771E91", cComp: "C2F31CCD", cPop: "9D9BD251" };
   try { if (window.fbq) fbq("trackCustom", "ABPreco", { variante: v }); } catch (e) {}
 })();
