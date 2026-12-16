@@ -28,9 +28,9 @@
     </script>
     <!-- End Meta Pixel Code -->
     <script src="https://tracker.appdigitalhub.com.br/tracker.js" async data-endpoint="https://tracker.appdigitalhub.com.br" data-checkout="appdigitalhub.com.br/c/"></script>
-    <script src="/ab.js?v=3"></script>
+    <script src="/ab.js?v=4"></script>
     <script src="/vsl.js?v=2"></script>
-    <script type="module" crossorigin src="/assets/main-Dy8Zw5HY-ab4.js"></script>
+    <script type="module" crossorigin src="/assets/main-Dy8Zw5HY-ab5.js"></script>
     <link rel="modulepreload" crossorigin href="/assets/src-T0j2qJjL.js">
     <link rel="stylesheet" crossorigin href="/assets/src-CK2G9DW1.css">
     <style>
@@ -45,6 +45,12 @@
       #biblioteca,#para-quem,#como-funciona,#transicao{display:none!important}
       #galeria .marquee:nth-child(6),#galeria .marquee:nth-child(7),#galeria .gallery-note{display:none!important}
       #modelos-natal-showcase>div:nth-child(3){display:none!important}
+      /* 3 planos (16/12): celular Básico, Plus, Completo; computador Básico, Completo (meio), Plus */
+      #oferta .grid>.order-1{order:1} #oferta .grid>[class*="order-2 lg:order-3"]{order:2} #oferta .grid>[class*="order-3 lg:order-2"]{order:3}
+      @media (min-width:1024px){
+        #oferta .grid.lg\:grid-cols-3{grid-template-columns:repeat(3,minmax(0,1fr));max-width:1200px}
+        #oferta .grid>[class*="order-3 lg:order-2"]{order:2} #oferta .grid>[class*="order-2 lg:order-3"]{order:3}
+      }
     </style>
   </head>
   <body>
