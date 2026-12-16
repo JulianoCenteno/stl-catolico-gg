@@ -4,7 +4,7 @@
    Barra de progresso rápida no começo. Pausa quando a aba fica escondida.
    O componente React chama window.__vslInit(caixa) com uma div vazia. */
 (function () {
-  var VIDEO = "https://i.imgur.com/sdGjkUK.mp4";
+  var VIDEO = "/video/vsl.mp4?v=1";
   var CAPA = "/images/vsl-poster.webp";
 
   var css = ""
